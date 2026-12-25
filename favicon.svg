@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="512" height="512" fill="none">
+  <defs>
+    <linearGradient id="ipFluidGrad" x1="12" y1="88" x2="88" y2="12" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#29B88D"/>
+      <stop offset="100%" stop-color="#6CE5B1"/>
+    </linearGradient>
+  </defs>
+  <rect x="18" y="24" width="16" height="58" rx="8" fill="url(#ipFluidGrad)"/>
+  <path d="M52 28C68.5 28 80 39.5 80 55C80 70.5 68.5 82 52 82C45 82 40 78 40 72.5C40 67.5 44.5 64 51 64C59 64 64 60 64 55C64 49 58.5 44.5 51 44.5H42V28H52Z" fill="url(#ipFluidGrad)" opacity="0.94"/>
+  <circle cx="26" cy="14" r="7.5" fill="#F6C453"/>
+</svg>
